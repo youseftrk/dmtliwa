@@ -1,0 +1,14 @@
+/* Keep the fixed shell still; give the booking form its own native touch scroller. */
+@media (pointer: coarse) {
+  [data-slot="dialog-content"]:has(.booking-flow-shell) {
+    overflow: hidden !important;
+  }
+
+  [data-slot="dialog-content"]:has(.booking-flow-shell) > [data-slot="dialog-body"] {
+    min-height: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+}
